@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+chroma_db/
+.env
+.idea/
+.vscode/
+~$*
+output/git_root.txt
+output/git_status.txt

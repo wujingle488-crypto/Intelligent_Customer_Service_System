@@ -1,0 +1,17 @@
+作业3 提交说明
+================
+学号：423109070316
+姓名：武京乐
+
+提交截图：
+1. screenshots\作业3_streamlit前端主页面.png
+2. screenshots\作业3_RAG知识库对话记录.png
+3. screenshots\作业3_向量知识库embedding_metadata数据.png
+
+Git：
+https://github.com/wujingle488-crypto/Intelligent_Customer_Service_System.git
+
+启动：
+.\.venv\Scripts\activate
+python scripts\prepare_and_chat.py
+streamlit run streamlit_app.py --server.port 8503

@@ -1,0 +1,9 @@
+streamlit
+chromadb
+sentence-transformers
+torch
+pandas
+python-docx
+pillow
+python-dotenv
+langchain-openai

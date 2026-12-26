@@ -1,0 +1,19 @@
+作业3 环境说明
+================
+
+1. Python 虚拟环境
+   - 使用 D:\DevelopTools\anaconda\python.exe 创建
+   - 路径：D:\桌面\生产实习\作业3-智能客服系统\.venv
+
+2. 启动步骤
+   .\.venv\Scripts\activate
+   python scripts\prepare_and_chat.py
+   streamlit run streamlit_app.py --server.port 8503
+
+3. 页面说明
+   - 客服主页：Streamlit 前端主页面
+   - RAG知识库对话记录：查看历史问答
+   - 向量知识库 embedding_metadata：查看向量维度、预览和 metadata
+
+4. 嵌入模型
+   D:\DevelopTools\models\bge-small-zh-v1.5

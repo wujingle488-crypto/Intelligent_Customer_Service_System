@@ -1,0 +1,49 @@
+collection=customer_service_kb count=87
+id=faq_001
+metadata={'source': 'knowledge_base', 'file': 'faq.txt', 'type': 'faq', 'question': '怎么退货？'}
+embedding_dim=512 preview=[0.0432, 0.0163, 0.0542, 0.0675, 0.0248, -0.0335, -0.0192, 0.0188]
+document=问：怎么退货？
+答：进入我的订单，选择对应订单点击申请退货，审核通过后按提示寄回商品。退货政策：7天内可无理由退货。
+----------------------------------------
+id=faq_002
+metadata={'type': 'faq', 'source': 'knowledge_base', 'question': '退货需要什么条件？', 'file': 'faq.txt'}
+embedding_dim=512 preview=[0.0103, 0.0238, 0.0670, 0.0583, 0.0506, -0.0768, -0.0176, 0.0218]
+document=问：退货需要什么条件？
+答：签收后7天内，商品未使用、包装完好且不影响二次销售，可申请无理由退货。
+----------------------------------------
+id=faq_003
+metadata={'question': '哪些商品不能退货？', 'source': 'knowledge_base', 'type': 'faq', 'file': 'faq.txt'}
+embedding_dim=512 preview=[0.0154, -0.0060, 0.0683, 0.0819, 0.0309, -0.0720, -0.0119, 0.0016]
+document=问：哪些商品不能退货？
+答：生鲜食品、定制商品和已拆封的贴身用品不支持无理由退货。
+----------------------------------------
+id=faq_004
+metadata={'file': 'faq.txt', 'type': 'faq', 'source': 'knowledge_base', 'question': '退货运费谁承担？'}
+embedding_dim=512 preview=[-0.0105, 0.0396, 0.0559, 0.0585, 0.0405, -0.0712, -0.0210, 0.0432]
+document=问：退货运费谁承担？
+答：质量问题由平台承担运费；无理由退货由顾客承担运费。
+----------------------------------------
+id=faq_005
+metadata={'question': '退款多久到账？', 'source': 'knowledge_base', 'type': 'faq', 'file': 'faq.txt'}
+embedding_dim=512 preview=[0.0235, 0.0101, 0.0621, 0.0633, 0.0235, -0.0364, -0.0538, 0.0465]
+document=问：退款多久到账？
+答：仓库验收通过后，退款将在3个工作日内原路退回。
+----------------------------------------
+id=faq_006
+metadata={'type': 'faq', 'source': 'knowledge_base', 'question': '可以换货吗？', 'file': 'faq.txt'}
+embedding_dim=512 preview=[0.0370, 0.0681, 0.0542, 0.0232, 0.1014, -0.0928, -0.0099, 0.0046]
+document=问：可以换货吗？
+答：换货政策：15天内可换货。尺码不合适、发错颜色或轻微质量问题可申请换货。
+----------------------------------------
+id=faq_007
+metadata={'type': 'faq', 'file': 'faq.txt', 'question': '换货次数有限制吗？', 'source': 'knowledge_base'}
+embedding_dim=512 preview=[-0.0234, 0.0687, 0.0822, 0.0638, 0.0546, -0.0748, -0.0305, -0.0040]
+document=问：换货次数有限制吗？
+答：同一订单同一商品仅支持换货一次。
+----------------------------------------
+id=faq_008
+metadata={'question': '换货运费怎么算？', 'type': 'faq', 'file': 'faq.txt', 'source': 'knowledge_base'}
+embedding_dim=512 preview=[0.0071, 0.0687, 0.0411, 0.0284, 0.0633, -0.1081, -0.0574, -0.0081]
+document=问：换货运费怎么算？
+答：因商家原因换货由商家承担运费，因个人喜好更换由顾客承担。
+----------------------------------------
